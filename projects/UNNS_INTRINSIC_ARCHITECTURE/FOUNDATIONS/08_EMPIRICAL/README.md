@@ -1,0 +1,2 @@
+# Empirical and physical correspondence
+Maintain separate evidence for structural regime experiments, numerical certificates, and physical interpretation. For each physical case record raw data provenance, model/grammar, measurement, uncertainty, controls, and negative findings. No automatic physical identification follows from an exact arithmetic result. Start with SRC-14, SRC-12, SRC-13 and SRC-11.

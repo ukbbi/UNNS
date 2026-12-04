@@ -1,0 +1,2 @@
+# Cross-Domain Correspondence Map
+Each entry is initially a question, not a proof. Establish domains independently. Give explicit maps, relations preserved/reflected, injectivity/surjectivity if relevant, commuting diagrams, hypotheses, examples and counterexamples. Distinguish analogy, common abstraction, embedding, quotient, isomorphism and theorem transfer. Avoid circularly defining both sides from the same grammar.

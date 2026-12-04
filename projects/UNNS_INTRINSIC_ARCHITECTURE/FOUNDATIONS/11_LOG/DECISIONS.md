@@ -1,0 +1,12 @@
+# Design decisions
+- Organize the local workspace by structural questions and research function, not duplicate source repositories.
+- Use one root folder in ZIP, relative links and Windows-safe directory names.
+- Include the original roadmap unchanged; retain the historical commit rather than silently switching to main.
+- Treat source assignments, proposed correspondences, extraction leads and hypothesis tests as preliminary working decisions.
+- Use Markdown and CSV rather than a database or a new computational engine; add tools only when research requires them.
+- Research precedes publication; 10_MONOGRAPH stays dormant until the five stages warrant it.
+- Algebra is mapped onto Compatibility and Refinement; no fourteenth atlas category is introduced.
+- Resolved 2026-11-29: 01_SOURCES/Roadmap.pdf is replaced by a cleaned copy without link tracking parameters, to meet the attribution policy. This supersedes the earlier decision to include the original unchanged.
+- IA-001 (2026-11-29): investigation records live in 09_SYNTHESIS/IA-001; shared registers carry rows that point to them.
+- IA-001 working framework, open to revision: access is recorded as two data, the branch family and the integer vertex domain. This is not a definition of the Substrate.
+- IA-001: inherited certificates that were not replayed are recorded as NOT_RERUN with baseline hashes.
