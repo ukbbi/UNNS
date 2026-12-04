@@ -53,6 +53,10 @@ The integrity of the files is checked from the top folder:
 
 A finite check tests a statement or one of its ingredients; it does not replace a proof.
 
+## Repository settings
+
+`.gitignore` re-includes `*.csv` so that the CSV registers are tracked even where a rule at a higher level of the repository ignores that extension. `.gitattributes` keeps the CSV files and batch files byte for byte.
+
 ## Display on GitHub
 
 Statements, proofs and reports are Markdown with mathematics between `$` and `$$`. Mathematics is written for the GitHub renderer: no `#` inside a formula (the count of a set is written `\operatorname{card}`), and no vertical bar inside a formula in a table cell (written `\lvert`, `\rvert` or `\mid`).
