@@ -34,12 +34,12 @@ The comprehensive mathematical characterization of the UNNS Substrate and the ge
 
 The investigation begins with the generalized nesting operation
 
-$$
+```math
 z\perp_k N
 =
 z\frac{(N+1)^k}{N^{k-1}},
 \qquad k\geq2.
-$$
+```
 
 Different state domains, label domains and admissibility conditions give rise to distinct mathematical architectures.
 
@@ -55,38 +55,38 @@ Architecture D constitutes the principal mathematical domain of ICA-I.
 
 For the quadratic case, let
 
-$$
+```math
 D=\mathbb Z[i]\setminus\{0\}.
-$$
+```
 
 An elementary nesting transition is defined by
 
-$$
+```math
 x\longrightarrow y
 \quad\Longleftrightarrow\quad
 y=x\frac{(N+1)^2}{N},
-$$
+```
 
 where
 
-$$
+```math
 N\in\mathbb Z[i]\setminus\{0,-1\},
 \qquad N\mid x.
-$$
+```
 
 Since consecutive Gaussian integers are coprime, the preservation of Gaussian integer states satisfies the exact admissibility law
 
-$$
+```math
 x\frac{(N+1)^2}{N}\in\mathbb Z[i]
 \quad\Longleftrightarrow\quad
 N\mid x.
-$$
+```
 
 The resulting directed elementary nesting graph is denoted by
 
-$$
+```math
 G_2=(D,E).
-$$
+```
 
 The mathematical investigation distinguishes:
 
@@ -115,16 +115,16 @@ Extending the labels themselves to Gaussian integers introduces contraction, rot
 
 The unrestricted Gaussian nesting architecture satisfies universal accessibility:
 
-$$
+```math
 \forall x,y\in D,
 \qquad x\leadsto y.
-$$
+```
 
 Universal Gaussian accessibility is established for every integer nesting exponent
 
-$$
+```math
 k\geq2.
-$$
+```
 
 The quadratic architecture has directed cycles of minimum length three.
 
@@ -138,9 +138,9 @@ Complete mutual accessibility does not erase the mathematical differentiation of
 
 For the quadratic Gaussian nesting graph, the automorphism group is exactly
 
-$$
-\boxed{\operatorname{Aut}(G_2)\cong D_4.}
-$$
+```math
+\boxed{\mathrm{Aut}(G_2)\cong D_4.}
+```
 
 The elementary architecture determines Gaussian integer identity up to multiplication by a Gaussian unit and complex conjugation.
 
@@ -158,35 +158,35 @@ The directed three-cycles of the quadratic nesting architecture admit a complete
 
 Their vertex sets have the forms
 
-$$
+```math
 \{x,2x,(1+i)x\},
-$$
+```
 
-$$
+```math
 \{x,2x,(1-i)x\},
-$$
+```
 
 and
 
-$$
+```math
 \{x,4x,-2x\}.
-$$
+```
 
 The number of directed three-cycles through a state contains exact information about its valuation at the Gaussian prime
 
-$$
+```math
 \pi=1+i.
-$$
+```
 
 Writing
 
-$$
+```math
 v(x)=v_\pi(x),
-$$
+```
 
 the cycle count satisfies
 
-$$
+```math
 c(x)=
 \begin{cases}
 3,&v(x)=0,\\
@@ -194,7 +194,7 @@ c(x)=
 8,&v(x)=2,3,\\
 9,&v(x)\geq4.
 \end{cases}
-$$
+```
 
 Although this individual observable saturates at valuation four, combinations of finite relational configurations recover every fixed valuation class.
 
@@ -217,43 +217,43 @@ Let $G_\triangle$ denote the spanning subgraph containing precisely those elemen
 
 Every nonzero Gaussian integer can be expressed in the form
 
-$$
+```math
 x=u\pi^n a,
-$$
+```
 
 where
 
-$$
+```math
 u\in\{1,i,-1,-i\},
 \qquad n\geq0,
 \qquad \pi\nmid a.
-$$
+```
 
 The associate class of $a$ is called the odd core of $x$.
 
 The triangular subgraph decomposes into infinitely many isomorphic strongly connected components:
 
-$$
+```math
 C_a=
 \{u\pi^n a:
 u\in\{1,i,-1,-i\},\ n\geq0\}.
-$$
+```
 
 Each component contains four states at every valuation level.
 
 The automorphism group of each infinite component is exactly
 
-$$
-\operatorname{Aut}(C_a)\cong D_4.
-$$
+```math
+\mathrm{Aut}(C_a)\cong D_4.
+```
 
 If $I$ denotes the countably infinite set of component indices, the complete triangular architecture has automorphism group
 
-$$
-\operatorname{Aut}(G_\triangle)
+```math
+\mathrm{Aut}(G_\triangle)
 \cong
-D_4^I\rtimes\operatorname{Sym}(I).
-$$
+D_4^I\rtimes\mathrm{Sym}(I).
+```
 
 This is the unrestricted wreath product: internal symmetries may act independently within every component, and the components may be permuted arbitrarily.
 
@@ -263,13 +263,13 @@ Thus a globally strongly connected nesting architecture contains an intrinsicall
 
 The full elementary architecture, its triangular subgraph and the universal reachability relation possess different symmetry groups:
 
-$$
-\operatorname{Aut}(G_2)
+```math
+\mathrm{Aut}(G_2)
 \subsetneq
-\operatorname{Aut}(G_\triangle)
+\mathrm{Aut}(G_\triangle)
 \subsetneq
-\operatorname{Sym}(D).
-$$
+\mathrm{Sym}(D).
+```
 
 The full elementary architecture has eight global automorphisms.
 
@@ -287,18 +287,18 @@ This provides an exact mathematical example of the relationship between structur
 
 The elementary architecture contains a parameter-free definable relation
 
-$$
+```math
 J(x,y)
 \quad\Longleftrightarrow\quad
 y\in\{ix,-ix\}.
-$$
+```
 
 Consider the paired architecture
 
-$$
+```math
 \mathcal O=
 \{(x,y):J(x,y)\}.
-$$
+```
 
 Its elementary transitions require simultaneous nesting adjacency in both coordinates.
 
@@ -306,27 +306,27 @@ The absence of opposite nesting multipliers ensures that such paired transitions
 
 Consequently, the paired architecture decomposes into exactly two strongly connected sheets:
 
-$$
+```math
 \mathcal O_+
 =
 \{(x,ix):x\in D\},
-$$
+```
 
-$$
+```math
 \mathcal O_-
 =
 \{(x,-ix):x\in D\}.
-$$
+```
 
 Each sheet is isomorphic to the full quadratic Gaussian nesting graph.
 
 Considered as an independent relational structure, the paired architecture has automorphism group
 
-$$
-\operatorname{Aut}(\mathcal O)
+```math
+\mathrm{Aut}(\mathcal O)
 \cong
 (D_4\times D_4)\rtimes C_2,
-$$
+```
 
 of order 128.
 
@@ -334,15 +334,15 @@ Naming the reference orientation $(1,i)$ permits reconstruction of oriented mult
 
 The same construction distinguishes the individual transformations
 
-$$
+```math
 x\longmapsto(1+i)x
-$$
+```
 
 and
 
-$$
+```math
 x\longmapsto(1-i)x.
-$$
+```
 
 The reference orientation selects one of two intrinsically existing coherent structures. It does not create their global coherence.
 
@@ -350,31 +350,31 @@ The reference orientation selects one of two intrinsically existing coherent str
 
 For an admissible elementary nesting transition
 
-$$
+```math
 y=x\frac{(N+1)^2}{N},
-$$
+```
 
 the change in any Gaussian prime valuation satisfies
 
-$$
+```math
 \boxed{
 v_p(y)-v_p(x)
 =
 2v_p(N+1)-v_p(N).
 }
-$$
+```
 
 A principal result of ICA-I v005 establishes the exact equivalence
 
-$$
+```math
 \boxed{
 T(x,y)
 \iff
-E(x,y)\land\operatorname{Comp}(x,y),
+E(x,y)\land\mathrm{Comp}(x,y),
 }
-$$
+```
 
-where $T$ denotes triangular adjacency and $\operatorname{Comp}$ denotes membership in the same triangular component.
+where $T$ denotes triangular adjacency and $\mathrm{Comp}$ denotes membership in the same triangular component.
 
 Equivalently, an elementary nesting transition belongs to a directed three-cycle precisely when it preserves every non-dyadic Gaussian prime valuation.
 
@@ -393,17 +393,17 @@ This establishes a precise relationship between recurrence and the organization 
 
 The quotient of the elementary Gaussian graph by triangular component membership defines the odd-core architecture
 
-$$
+```math
 \mathcal Q=
 G_2/{\sim_\triangle}.
-$$
+```
 
 Writing the odd parts of $N$ and $N+1$ as $d$ and $c$, respectively, the quotient transition law is
 
-$$
+```math
 [a]\longrightarrow
 \left[\frac{ac^2}{d}\right].
-$$
+```
 
 Quotient adjacency is decidable by an exact finite certificate involving one greatest common divisor and at most eight candidate labels.
 
@@ -413,17 +413,17 @@ Access between components is governed by activation thresholds.
 
 For a quotient edge $[a]\to[b]$, there is a minimum dyadic valuation
 
-$$
+```math
 h(a,b)
 =
 \min_{N\in L(a,b)}v_\pi(N),
-$$
+```
 
 such that a state $x\in C_a$ admits an elementary transition into $C_b$ precisely when
 
-$$
+```math
 v_\pi(x)\geq h(a,b).
-$$
+```
 
 The release establishes the exact threshold mechanism and verifies it over finite computational domains.
 
@@ -490,25 +490,25 @@ The investigation extends from the structural identity of mathematical objects t
 
 For two elementary edges, define synchronization by
 
-$$
-\operatorname{Sync}(x,y,u,v)
+```math
+\mathrm{Sync}(x,y,u,v)
 \iff
 E(x,y)\land E(u,v)
 \land
 \frac{y}{x}=\frac{v}{u}.
-$$
+```
 
 Synchronization identifies two admissible nesting transitions carrying the same multiplier.
 
 The principal reconstruction theorem establishes
 
-$$
+```math
 \boxed{
-\operatorname{Mult}\in\mathrm{FO+TC}(1)
+\mathrm{Mult}\in\mathrm{FO+TC}(1)
 \iff
-\operatorname{Sync}\in\mathrm{FO+TC}(1).
+\mathrm{Sync}\in\mathrm{FO+TC}(1).
 }
-$$
+```
 
 General Gaussian multiplication is therefore equivalent, in the specified logical language, to the uniform relational recognition of identical elementary transformations.
 

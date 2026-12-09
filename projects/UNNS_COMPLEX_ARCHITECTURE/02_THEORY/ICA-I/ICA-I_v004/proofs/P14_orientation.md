@@ -12,7 +12,7 @@ The first three terms are Gaussian integers, so $NM\mid N+M$. Then $N\mid NM\mid
 - $u=-1$: $r_N+r_{-N}=(N+2+\tfrac1N)+(-N+2-\tfrac1N)=4\ne0$.
 - $u=\pm i$: $\dfrac{N+M}{NM}=\dfrac{1+u}{uN}$ must be a Gaussian integer, so $N\mid\dfrac{1+u}{u}$, which is $1-i$ for $u=i$ and $1+i$ for $u=-i$. Hence $N$ is a unit or an associate of $1+i$ (norm 1 or 2); excluding $N=-1$, the labels are $1,\pm i,\pm1\pm i$. Their multipliers are
 $$r_1=4,\quad r_{\pm i}=2,\quad r_{1\pm i}=\tfrac{7\pm i}2,\quad r_{-1+i}=\tfrac{1+i}2,\quad r_{-1-i}=\tfrac{1-i}2,$$
-all with positive real part; so $\operatorname{Re}(r_N+r_M)>0$ and no pair sums to zero.
+all with positive real part; so $\mathrm{Re}(r_N+r_M)>0$ and no pair sums to zero.
 For the consequence: $y=r_Nx$ and $-y=r_Mx$ with $x\ne0$ would give $r_N+r_M=0$. ∎
 
 Exact computation: no pair among the 623 labels with $\lvert\mathrm{re}\rvert,\lvert\mathrm{im}\rvert\le12$ (388,129 ordered pairs) has $r_N+r_M=0$ (verify X05).
