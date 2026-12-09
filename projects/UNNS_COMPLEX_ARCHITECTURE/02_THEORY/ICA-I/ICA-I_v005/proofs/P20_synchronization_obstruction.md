@@ -1,0 +1,12 @@
+# P20 — First-order obstruction to synchronisation (T61)
+
+UNNS Research Collective. Block far-tuple lemma T49a (v004, P13): for a first-order $\varphi$ with blocks $\bar z_1,\dots,\bar z_k$ there are $r,q$ such that, if the blocks are pairwise more than $2r+1$ apart, the truth of $\varphi$ depends only on the types $\mathrm{tp}^r_q(\bar z_j)$ of the blocks; there are finitely many such types for blocks of a given length. Balls of $G_2$ are finite (Fact L).
+
+## T61
+**Statement.** $\mathrm{Sync}$ is not first-order definable in $(\mathfrak G;\bar a)$ for any finite tuple $\bar a$.
+
+**Two facts.** (F1) There are infinitely many distinct multipliers: $r_N=N+2+1/N$ takes infinitely many values (X07: 3,718 distinct values among 3,719 labels $|\mathrm{re}|,|\mathrm{im}|\le30$; $r_N=r_M$ with $N\ne M$ forces $M=1/N$, both labels, so $N$ is a unit; only the ratio $2$, with $N=\pm i$, has two labels). (F2) Every multiplier is realised by infinitely many edges: $x=Nt$ for arbitrary $t$, with distinct $x$ for distinct $t$.
+
+*Proof.* Suppose $\varphi(x,y,u,v;\bar a)$ defines Sync; take $r,q$ from T49a for the blocks $(x,y)$, $(u,v)$, $\bar a$. Build edges $e_1,e_2,\dots$ with pairwise distinct multipliers (F1), each with both endpoints outside the finite set $N_{2r+1}(\bar a)\cup N_{2r+1}(e_1)\cup\dots\cup N_{2r+1}(e_{j-1})$ (possible by F2). There are finitely many types $\mathrm{tp}^r_q$ of 2-blocks, so two edges $A=e_i$, $B=e_j$ have the same type. Let $C$ be an edge with the multiplier of $A$ and both endpoints outside $N_{2r+1}(\bar a)\cup N_{2r+1}(A)\cup N_{2r+1}(B)$ (F2). The tuples $(C;A;\bar a)$ and $(C;B;\bar a)$ have pairwise far blocks and block-wise equal types, so $\varphi(C,A;\bar a)\iff\varphi(C,B;\bar a)$. But $\mathrm{Sync}(C,A)$ holds and $\mathrm{Sync}(C,B)$ fails, since $A$ and $B$ have different multipliers. Contradiction. ∎
+
+**Remarks.** (1) Even the restriction of Sync to triangular edges of ratio class $\{\tfrac{1\pm i}2\}$ is not first-order definable with parameters: conjugation fixes a positive integer $x$ and exchanges the edge $x\to\tfrac{1+i}2x$ with $x\to\tfrac{1-i}2x$, as in T54; T65(a) shows it is FO+TC-definable. (2) Consequence: by T60(i), first-order definability of Mult would give that of Sync, so Mult is not first-order definable (already T49(b)). The remark about the class $\{\tfrac{1\pm i}2\}$ uses even positive integers $x$ and an edge $C$ of the same ratio far from $A$, $B$ and $\bar a$.

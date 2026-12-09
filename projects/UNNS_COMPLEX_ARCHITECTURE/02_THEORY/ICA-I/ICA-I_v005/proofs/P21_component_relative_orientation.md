@@ -1,0 +1,16 @@
+# P21 — Component-relative orientation (T62) and the global problem (T67)
+
+UNNS Research Collective. $O=\{(x,y):y=\pm ix\}$, $L((x,y),(u,v))\iff J(x,y)\wedge J(u,v)\wedge E(x,u)\wedge E(y,v)$ (v004), with the two sheets $O_\pm$ and no $L$-edge between them (T52). $H(x,y)\iff x=2y$ is a partial function, FO-definable (T30); halving lowers $v_\pi$ by 2. Terminal states of a halving descent have $v_\pi\in\{0,1\}$ (v004, T55); a component $C_a$ has 8 of them, $i^k\pi^ea$, $e\in\{0,1\}$, $k\in\mathbb Z/4$.
+
+## T62
+Define $R_\mathrm{comp}((x,y),(x',y'))\iff J(x,y)\wedge J(x',y')\wedge\mathrm{Comp}(x,x')\wedge\bigl(y/x=y'/x'\bigr)$: two orientation pairs on the same dyadic component have the same orientation.
+
+**Statement.** (a) $R_\mathrm{comp}$ is definable in FO+DTC without parameters: it is first-order in a deterministic closure of $H\times H$ on pairs (arity 2). (b) It is not first-order definable with any finite parameter tuple.
+
+*Proof.* (a) Let $(x,y)\in O$, $y=\varepsilon ix$. Halve both coordinates together until $x$ cannot be halved: $(x_t,y_t)=(x/2^m,y/2^m)$ with $m=\lfloor v_\pi(x)/2\rfloor$; $y_t=\varepsilon ix_t$, and the descent is deterministic because $H\times H$ is a partial function; the terminal pair is first-order recognisable. If $x,x'$ lie on the same component then $x_t,x'_t$ are among its 8 terminal states. Any two of them are joined by a directed path of triangular edges of length $\le3$ (the table `outputs/terminal_distances.csv`, from the coordinate law of T37, has maximum entry 3; for a general core $a$ the paths of $C_1$ scale to $C_a$ by (S), P19). A triangular step $x_j\to x_{j+1}$ lifts to the $L$-step $(x_j,\varepsilon ix_j)\to(x_{j+1},\varepsilon ix_{j+1})$ because unit multiplication preserves edges. So terminal pairs of the same sign are joined by an $L$-path of length $\le3$; terminal pairs of different signs are never joined by T52. Hence $R_\mathrm{comp}$ holds iff $\mathrm{Comp}(x,x')$ (T55) and the terminal pairs are joined by an $L$-path of length $\le3$, which is a first-order condition on the two terminal pairs.
+(b) $\mathrm{Comp}(x,x')\iff\exists y\,y'\,R_\mathrm{comp}((x,y),(x',y'))$: if $x,x'$ lie on the same component take $y=ix$, $y'=ix'$; conversely $R_\mathrm{comp}$ includes Comp. A first-order definition of $R_\mathrm{comp}$ with parameters would define Comp with parameters, contradicting T49(e). ∎
+
+*Computed* (X08): 48 random pairs of oriented pairs on components with odd cores $1$, $1+2i$, $3$, $2+i$ and levels up to 9 are decided correctly by halving plus an $L$-path of length $\le3$. The proposal's bound of twelve steps is a valid but loose upper bound; the exact diameter of the terminal states is 3.
+
+## T67 — transport between distinct odd cores (open)
+**Status: open (OP23).** The descent of T62 ends in terminal states whose cores differ when $x,x'$ lie on different components, and no deterministic step connects distinct cores in general: a deterministic reduction of the odd core by an erasure edge needs an odd label $N=w\pi^\ell-1$ dividing the core, which is not available for every core. By T58 any path between cores uses edges of Q, whose choice is non-deterministic. Global relative orientation, and oriented quarter-turn with $(1,i)$, in FO+DTC therefore remain open (OP19, OP23).
