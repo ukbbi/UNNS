@@ -1,0 +1,45 @@
+# BIA-I v008 — Release notes
+
+Release date 2026-12-11. UNNS Research Collective.
+
+Status: locally validated research release, verifier 12/12 PASS.
+
+New results:
+
+- **BIA-58.** Saturated histories characterised. All-word Fuss–Catalan lower
+  bound, exact for r ≤ 2 (proved).
+- **BIA-59.** Prime-resource weighted upper bound A_{k,ℓ} ≤ 2^{ur}(1+W)^ℓ.
+  Label efficiencies ρ_3 = ρ_4 = 2^{−1/3} > ρ_5 = 16/25 (proved).
+- **BIA-60.** s(1/2 − η) = 6η log2(1/η) + (6 log2 e − 16)η + O(η^{1.9316}).
+  Narrower bounds at all 47 rationals (proved; resolves v007 O13).
+- **BIA-61.** Ψ(θ) = θ/2 + ½ log2(1 + κ2^{−θ/6}) + O((4/5)^θ), limit constant
+  6/(2^{8/3} ln 2) = 1.363261 (proved).
+- **BIA-62.** Coarse observations reveal a vanishing fraction of the information.
+  At 2^64, (L, D_1) reveal 5.30 of 55.10 bits (proved).
+- **BIA-63.** Gap J ∈ {3r} ∪ [0, 3r−3]. P(J = 3r) = 1 − O(ℓ^{−3}), with exact
+  constants 6, 40, 126, 288 (proved).
+- **BIA-64.** At fixed defect the information is asymptotically all arrangement
+  (proved).
+- **BIA-65.** (a) Conditional enumerative code given depth (proved). (b) Label
+  content shares for k ≤ 40 (investigation).
+
+Checks V1–V12:
+
+| check | subject |
+|---|---|
+| V1 | constants and label efficiencies |
+| V2 | characterisation of saturated histories |
+| V3 | the Fuss–Catalan construction |
+| V4 | the review's example histories |
+| V5 | the weighted bound, exact and on the table |
+| V6 | the gap and saturated dominance |
+| V7 | endpoint bounds |
+| V8 | second-order convergence |
+| V9 | pressure bounds |
+| V10 | coarse observations |
+| V11 | the conditional code |
+| V12 | label content |
+
+Corrections: v007 BIA-57(b) wording; v007 O13 status (CORRECTIONS.md).
+
+Frozen: v001 to v007 unchanged.
