@@ -27,7 +27,7 @@ Reference baseline: ukbbi/UNNS, commit 1b732b25ad0e939e9e444a68e273368023f1b157
 ## Records cited by individual results
 
 - [SIB-I v001 register](https://github.com/ukbbi/UNNS/blob/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_INDUCED_STRUCTURES/investigations/SEQUENCES/SIB_I_v001/REGISTER.md): incoming fibre, finite ancestry, powers-of-two fibres.
-- [SIB-I v002 register](https://github.com/ukbbi/UNNS/blob/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_INDUCED_STRUCTURES/investigations/SEQUENCES/SIB_I_v002/REGISTER.md): all-depth merger onset at 2^12.
+- [SIB-I v002 register](https://github.com/ukbbi/UNNS/blob/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_INDUCED_STRUCTURES/investigations/SEQUENCES/SIB_I_v002/REGISTER.md): all-depth merger onset at $`2^{12}`$.
 - [FIELD-I v010 theorems](https://github.com/ukbbi/UNNS/blob/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_MATH_FOUNDATIONS/sources/FIELD-I/v010/THEOREMS.md): T60, single-prime dominance.
 - [FIELD-I v012 theorems](https://github.com/ukbbi/UNNS/blob/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_MATH_FOUNDATIONS/sources/FIELD-I/v012/THEOREMS.md): scope erratum to T68.
 - [GEO-I v011](https://github.com/ukbbi/UNNS/tree/1b732b25ad0e939e9e444a68e273368023f1b157/projects/UNNS_Higher-Dimensional%20Geometry/GEO_I_v011): binary 0/1 cell model and minimum non-embedding witness rank (foundation for BIA-IV; not used in BIA-I).

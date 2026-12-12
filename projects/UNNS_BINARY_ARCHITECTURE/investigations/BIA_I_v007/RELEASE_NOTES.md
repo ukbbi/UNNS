@@ -6,14 +6,14 @@ Status: locally validated research release, verifier 10/10 PASS.
 
 New results:
 
-- BIA-48: ancestry defect and excess cost, Σε = r − log2 x_ℓ (proved).
-- BIA-49: the defect cycle (4, 4, 3) (exact).
-- BIA-50: J ≤ 3r, with equality characterised (proved).
-- BIA-51: A_{2ℓ+1,ℓ} = 1 + C(ℓ−1, 3) (proved; 65 table entries and k ≤ 221).
+- BIA-48: ancestry defect and excess cost, $`\sum \varepsilon = r - \log_{2} x_\ell`$ (proved).
+- BIA-49: the defect cycle $`(4, 4, 3)`$ (exact).
+- BIA-50: $`J \le 3r`$, with equality characterised (proved).
+- BIA-51: $`A_{2\ell +1,\ell} = 1 + C(\ell -1, 3)`$ (proved; 65 table entries and $`k \le 221`$).
 - BIA-52: endpoint spectrum law with explicit two-sided bounds (proved).
-- BIA-53: Ψ(θ) = θ/2 + Θ(2^{−θ/6}) with explicit constants (proved).
-- BIA-54: fixed-defect polynomials of degree 3r, Fuss–Catalan leading coefficients,
-  explicit for r ≤ 4 (proved).
+- BIA-53: $`\Psi (\theta ) = \theta /2 + \Theta (2^{-\theta /6})`$ with explicit constants (proved).
+- BIA-54: fixed-defect polynomials of degree $`3r`$, Fuss–Catalan leading coefficients,
+  explicit for $`r \le 4`$ (proved).
 - BIA-55: shallow-depth endpoint (open).
 - BIA-56: unique typical depth (open, corrected logical form).
 - BIA-57: enumerative history code; information revealed by depth and by the first
@@ -23,7 +23,7 @@ Checks V1–V10:
 
 - V1: inputs and the cycle identity.
 - V2: the cost inequality.
-- V3: exhaustive defect checks for k ≤ 24.
+- V3: exhaustive defect checks for $`k \le 24`$.
 - V4: maximal-depth formula.
 - V5: cycle construction.
 - V6: label-budget upper bound.

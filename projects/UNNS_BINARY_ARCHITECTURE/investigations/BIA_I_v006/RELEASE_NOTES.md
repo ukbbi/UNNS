@@ -6,16 +6,16 @@ Status: locally validated research release, verifier 9/9 PASS.
 
 New results:
 
-- BIA-39: depth-weighted partition function Z_k(θ) = Q_{2^k}(2^θ) (definition).
-- BIA-40: existence of the pressure Ψ(θ) for every real θ (proved).
-- BIA-41: shape of Ψ, rigorous envelopes, finite-k derivative identities, and the
+- BIA-39: depth-weighted partition function $`Z_{k}(\theta ) = \mathbb{Q}_{2^k}(2^{\theta})`$ (definition).
+- BIA-40: existence of the pressure $`\Psi (\theta )`$ for every real $`\theta`$ (proved).
+- BIA-41: shape of $`\Psi`$, rigorous envelopes, finite-k derivative identities, and the
   Shannon branch decomposition (proved).
-- BIA-42: depth concentration on [Ψ'_−(θ), Ψ'_+(θ)] at every θ, with no
+- BIA-42: depth concentration on $`[\Psi '_{-}(\theta ), \Psi '_{+}(\theta )]`$ at every $`\theta`$, with no
   differentiability assumption (proved).
-- BIA-43: A_{x,ℓ} ≤ x^s σ(s)^ℓ, the spectrum envelope g, localization
-  (0.0103, 0.4336) of uniform depths, and ∂Ψ(0) ⊂ (0.0103, 0.4336) (proved).
-- BIA-44: rational-depth entropy spectrum s(α) (proved).
-- BIA-45: Ψ(θ) = sup_α (s(α) + θα) and Legendre inversion (proved).
+- BIA-43: $`A_{x,\ell} \le x^{s} \sigma (s)^\ell`$, the spectrum envelope $`g`$, localization
+  $`(0.0103, 0.4336)`$ of uniform depths, and $`\partial \Psi (0) \subset (0.0103, 0.4336)`$ (proved).
+- BIA-44: rational-depth entropy spectrum $`s(\alpha )`$ (proved).
+- BIA-45: $`\Psi (\theta ) = \sup_{\alpha} (s(\alpha ) + \theta \alpha )`$ and Legendre inversion (proved).
 - BIA-46 and BIA-47: uniqueness and value of the typical depth, central limit
   theorem (open).
 

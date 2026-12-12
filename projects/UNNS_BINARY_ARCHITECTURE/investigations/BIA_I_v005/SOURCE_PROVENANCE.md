@@ -11,8 +11,8 @@ Reference baseline: ukbbi/UNNS at commit 1b732b25ad0e939e9e444a68e273368023f1b15
 
 Standard mathematics used without proof:
 
-- M. Fekete, "Über die Verteilung der Wurzeln bei gewissen algebraischen
-  Gleichungen mit ganzzahligen Koeffizienten", Math. Z. 17 (1923), 228–249:
+- $`M`$. Fekete, "Über die Verteilung der Wurzeln bei gewissen algebraischen
+  Gleichungen mit ganzzahligen Koeffizienten", Math. $`Z`$. 17 (1923), 228–249:
   subadditive (superadditive) lemma.
 - Perron–Frobenius theory of irreducible nonnegative matrices (BIA-33 (b)).
 - Python decimal module: ln and exp are correctly rounded (General Decimal

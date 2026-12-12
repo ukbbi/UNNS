@@ -6,22 +6,22 @@ the generative information can sit.
 
 Answers:
 
-- **Exact size of the elementary step.** The carry automaton of any relation b·y = a·x with coprime a, b has exactly
-  a + b − 1 live states, all reachable and pairwise different (BIA-81, BIA-83). The nesting step d has
-  d^2 + d − 2 live states; its residual machine has t^2 + d − 2 (odd part t), for example 1,120 states for d = 33.
-- **Depth.** Every state is reached in exactly n steps for all n ≥ ⌈log2(ab)⌉. The exact depth equals the first-reach depth
-  (BIA-82); the bound is attained for 54 of the labels d ≤ 200.
+- **Exact size of the elementary step.** The carry automaton of any relation $`b\cdot y = a\cdot x`$ with coprime $`a, b`$ has exactly
+  $`a + b - 1`$ live states, all reachable and pairwise different (BIA-81, BIA-83). The nesting step $`d`$ has
+  $`d^{2} + d - 2`$ live states; its residual machine has $`t^{2} + d - 2`$ (odd part t), for example 1,120 states for $`d = 33`$.
+- **Depth.** Every state is reached in exactly $`n`$ steps for all $`n \ge \lceil \log_{2} (ab)\rceil`$. The exact depth equals the first-reach depth
+  (BIA-82); the bound is attained for 54 of the labels $`d \le 200`$.
 - **Boundary of finite-state computation.** One label, and any finite set of labels, is finite-state; the unrestricted
   nesting relation is not, already for powers of two (BIA-84). A deterministic automaton correct on words of length at
-  most 2J + 1 needs at least J states (BIA-85).
-- **Content entropy.** The multiplicities of all labels up to k^{1+o(1)} carry a vanishing share of the history
-  entropy, with explicit bound (BIA-86). The full label multiset has entropy at most B_k + O(k log log k / log k),
-  where B_k is the expected budget used by labels above k (BIA-87). BIA-O15 is reduced to B_k = o(k), which is open
+  most $`2J + 1`$ needs at least $`J`$ states (BIA-85).
+- **Content entropy.** The multiplicities of all labels up to $`k^{1+o(1)}`$ carry a vanishing share of the history
+  entropy, with explicit bound (BIA-86). The full label multiset has entropy at most $`B_{k} + O(k \log \log k / \log k)`$,
+  where $`B_{k}`$ is the expected budget used by labels above $`k`$ (BIA-87). BIA-O15 is reduced to $`B_{k} = o(k)`$, which is open
   (BIA-88).
-- **Composition.** The first j steps of a history from 2^k compose to a shift and a multiplication by the odd part m_j of
-  the state, a machine with m_j states, and m_j^2 ≤ 2^{k − a_j} (BIA-89).
+- **Composition.** The first $`j`$ steps of a history from $`2^{k}`$ compose to a shift and a multiplication by the odd part $`m_{j}`$ of
+  the state, a machine with $`m_{j}`$ states, and $`m_{j}^{2} \le 2^{k - a_j}`$ (BIA-89).
 
-Run with Python 3.10+ from this folder. It needs only the standard library and reads the sibling folders BIA_I_v001 and
+Run with Python $`3.10+`$ from this folder. It needs only the standard library and reads the sibling folders BIA_I_v001 and
 v004 to v010. The generator takes about one minute and the verifier a few seconds:
 
     python scripts/run_bia11.py
