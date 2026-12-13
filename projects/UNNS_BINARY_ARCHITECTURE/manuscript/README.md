@@ -26,32 +26,37 @@ Finally the relation is analysed as a computational object. The exact state comp
 
 Let $`F(x)`$ be the number of histories of $`x`$, the empty history included.
 
-- **Completion.** The completed relation over the dyadic integers has Haar measure $`\mu(\overline{E}_{\mathbb{Z}_2}) = 25/72`$.
-- **Growth.** The histories of a power of two grow at an exponential rate $`\lambda`$,
+**Completion.** The completed relation over the dyadic integers has Haar measure $`\mu(\overline{E}_{\mathbb{Z}_2}) = 25/72`$.
 
-  ```math
-  F(2^k) = \lambda^{\,k+o(k)}, \qquad 2.11 \le \lambda \le 2^{1.547},
-  ```
+**Growth.** The histories of a power of two grow at an exponential rate $`\lambda`$,
 
-  so that $`F(2^k)/2^k \to \infty`$.
-- **Budget and defect.** Every history $`x \to x_1 \to \cdots \to x_\ell`$ of $`2^k`$ with labels $`d_1,\dots,d_\ell`$ satisfies
+```math
+F(2^k) = \lambda^{\,k+o(k)}, \qquad 2.11 \le \lambda \le 2^{1.547},
+```
 
-  ```math
-  \sum_{i=1}^{\ell} \log_2 \frac{d_i^{2}}{d_i - 1} \;=\; k - \log_2 x_\ell \;\le\; k,
-  ```
+so that $`F(2^k)/2^k \to \infty`$.
 
-  hence $`\ell \le k/2`$. The defect $`r = k - 2\ell`$ bounds the number $`J`$ of exceptional steps by $`J \le 3r`$, and at fixed defect the number of histories of length $`\ell`$ is eventually a polynomial of degree $`3r`$ whose leading coefficient is $`\mathrm{FC}(r)/(3r)! = 1/\bigl(r!\,(2r+1)!\bigr)`$, with $`\mathrm{FC}(r)`$ the Fuss–Catalan number.
-- **Information spectrum.** With $`\eta = \tfrac12 - \alpha`$ the distance from maximal relative depth,
+**Budget and defect.** Every history $`x \to x_1 \to \cdots \to x_\ell`$ of $`2^k`$ with labels $`d_1,\dots,d_\ell`$ satisfies
 
-  ```math
-  \widehat{s}\!\left(\tfrac12 - \eta\right)
-  = S_{\mathrm{main}}(\eta)
-  + \frac{96}{\ln 2}\,\eta^{8/3}
-  + \frac{3\cdot 2^{22/3}}{\ln 2}\,\eta^{10/3}
-  + O\!\left(\eta^{11/3}\right).
-  ```
-- **Coding.** An enumerative code identifies a history of $`x`$ with $`\lceil \log_2 F(x) \rceil`$ bits, which is optimal among codes of common length.
-- **Computation.** For a fixed label $`d`$ the carry automaton has $`d^2 + d - 2`$ live states; the unrestricted nesting relation is not regular in synchronized binary representation, and its membership is decided in polynomial time.
+```math
+\sum_{i=1}^{\ell} \log_2 \frac{d_i^{2}}{d_i - 1} \;=\; k - \log_2 x_\ell \;\le\; k,
+```
+
+hence $`\ell \le k/2`$. The defect $`r = k - 2\ell`$ bounds the number $`J`$ of exceptional steps by $`J \le 3r`$, and at fixed defect the number of histories of length $`\ell`$ is eventually a polynomial of degree $`3r`$ whose leading coefficient is $`\mathrm{FC}(r)/(3r)! = 1/\bigl(r!\,(2r+1)!\bigr)`$, with $`\mathrm{FC}(r)`$ the Fuss–Catalan number.
+
+**Information spectrum.** With $`\eta = \tfrac12 - \alpha`$ the distance from maximal relative depth,
+
+```math
+\widehat{s}\!\left(\tfrac12 - \eta\right)
+= S_{\mathrm{main}}(\eta)
++ \frac{96}{\ln 2}\,\eta^{8/3}
++ \frac{3\cdot 2^{22/3}}{\ln 2}\,\eta^{10/3}
++ O\!\left(\eta^{11/3}\right).
+```
+
+**Coding.** An enumerative code identifies a history of $`x`$ with $`\lceil \log_2 F(x) \rceil`$ bits, which is optimal among codes of common length.
+
+**Computation.** For a fixed label $`d`$ the carry automaton has $`d^2 + d - 2`$ live states; the unrestricted nesting relation is not regular in synchronized binary representation, and its membership is decided in polynomial time.
 
 ## Contents of this folder
 
