@@ -1,0 +1,9 @@
+# AXA-I v005 — Corrections and clarifications to AXA-I v004
+
+v004 is frozen and unchanged (its MANIFEST.json is not rewritten). The entries below record where its statements need a qualification. Each was found while preparing v005 and is checked by the scripts of this release. None changes a computed table of v004.
+
+| v004 location | Clarification |
+|---|---|
+| T29 (threshold law) | The phrase "the set of degrees at which a word is integral is an initial segment $`1..k_{\max}`$" uses $`k=1`$ only as an arithmetic extension of the formula $`\rho_k=A\,Q^k`$. The nesting graph is defined for $`k\ge2`$, so for the architecture the segment is $`2..k_{\max}`$ (empty if $`k_{\max}=1`$). In v005 a word with $`k_{\max}=1`$ is therefore integral at no admissible degree. The formula and all computed thresholds are unchanged. |
+| T28.4 (iteration of an integral pair) | Stated for $`k=2`$ with domain $`N\mid x`$. For every degree $`k\ge2`$ the domain invariant of an integral pair $`(N,M)`$ is $`D=N^{k-1}`$. Proof: $`D=\operatorname{lcm}\bigl(N^{k-1},\operatorname{den}(r_N/M^{k-1})\bigr)`$. At a prime $`p\mid M`$ with $`p\nmid N`$, integrality of $`r_Nr_M`$ gives $`k\,v_p(N+1)\ge(k-1)v_p(M)`$, so $`r_N/M^{k-1}`$ has no $`p`$ in its denominator; $`p\mid N`$ and $`p\mid M`$ is impossible for an integral pair; at a prime dividing $`N`$ but not $`M`$ the denominator is at most $`p^{(k-1)v_p(N)}`$. Hence $`\operatorname{den}(r_N/M^{k-1})\mid N^{k-1}`$. Checked for all integral pairs with labels $`<300`$, $`k=2..7`$ (62 pairs, 0 exceptions). The statement "infinite iteration iff $`D_w\mid x`$ and $`\rho\in\mathbb Z`$" is unaffected. |
+| Notation | v004 writes composites in execution order. v005 fixes $`H\cdot F`$ = "apply $`F`$ first" (REGISTER.md, conventions). With the opposite convention the two cancellation failures of T36 swap sides; both fail in either convention. |
