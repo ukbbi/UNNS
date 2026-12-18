@@ -66,7 +66,7 @@ def text_files():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--frozen", default=next((q for q in (os.path.join(os.path.dirname(WS), "investigations"), os.path.join(os.path.dirname(WS), "UNNS_AXIOMATIC_ARCHITECTURE", "investigations")) if os.path.isdir(q)), os.path.join(os.path.dirname(WS), "UNNS_AXIOMATIC_ARCHITECTURE", "investigations")))
+    ap.add_argument("--frozen", default=os.path.join(os.path.dirname(WS), "UNNS_AXIOMATIC_ARCHITECTURE", "investigations"))
     ap.add_argument("--allow-partial", action="store_true")
     a = ap.parse_args()
 

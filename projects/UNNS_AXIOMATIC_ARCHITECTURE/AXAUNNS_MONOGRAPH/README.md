@@ -2,16 +2,17 @@
 
 Workspace for the monograph **The Axiomatic Architecture of the UNNS Substrate: Nesting, Structural Necessity, Recurrence and Generative Completeness** (UNNS Research Collective). Version 1.0 (final release). The abstract, the introduction, Chapters 1 to 17, Appendices A to F and 132 numbered illustrations (with a List of Figures) are written. The open-problem register that formerly formed an appendix is kept as a supporting record, `stage4/OPEN_PROBLEM_REGISTER_BY_THEME.md`, and the monograph closes with Section 17.9 (further development of the UNNS Substrate) and Section 17.10. Chapter 16 carries the amendments of the review of version 0.11.0 (sharpness of the bound 2r, a scaled-square family of joint dimension two, the elementary lower bound); Chapter 17 is the closing synthesis; the axiomatic coherence audit is recorded in `stage4/AXIOMATIC_COHERENCE_AUDIT.md` and `scripts/axiomatic_coherence_audit.py`. The version carries the localized production corrections of the review of version 0.14.0. The verification and the editorial checks recorded here establish integrity, reproducibility and the stated finite checks; they are not an independent comprehensive proof review, a referee report or an assessment of novelty. The Stage 3 review (supplements, dependency graph, assignment, correction audit, Chapter 16 note), the Chapter 4 proof review and the public-vocabulary rule are recorded in `stage3/`.
 
-The mathematical foundation is the frozen release series AXA-I v001 to v012 (AXA-T01 to AXA-T89) in the folder `investigations` of the enclosing project `UNNS_AXIOMATIC_ARCHITECTURE`. Nothing in this workspace changes a frozen file.
+The mathematical foundation is the frozen release series AXA-I v001 to v012 (AXA-T01 to AXA-T89) in the sibling folder `UNNS_AXIOMATIC_ARCHITECTURE/investigations`. Nothing in this workspace changes a frozen file.
 
 ## Published copies
 
 | Item | Address |
 |---|---|
 | Typeset monograph (PDF) | [The_Axiomatic_Architecture_of_the_UNNS_Substrate.pdf](https://unns.tech/media/unns/UNNS_AXIOMATIC_ARCHITECTURE/The_Axiomatic_Architecture_of_the_UNNS_Substrate.pdf); the same file is `MONOGRAPH.pdf` in this folder |
+| Interactive dashboard | `../UNNS_AXIOMATIC_ARCHITECTURE_dashboard.html` in the project folder (self-contained; open it in a browser) |
 | Frozen research releases | [`projects/UNNS_AXIOMATIC_ARCHITECTURE`](https://github.com/ukbbi/UNNS/tree/5754abcc871c4e9eb2fd7886d4d674df7d4de323/projects/UNNS_AXIOMATIC_ARCHITECTURE), pinned to commit `5754abcc871c4e9eb2fd7886d4d674df7d4de323` |
 
-The evidence scripts of Appendix E ([page 246](https://unns.tech/media/unns/UNNS_AXIOMATIC_ARCHITECTURE/The_Axiomatic_Architecture_of_the_UNNS_Substrate.pdf#page=266)) are in `scripts/`.
+The evidence scripts of Appendix E ([page 221](https://unns.tech/media/unns/UNNS_AXIOMATIC_ARCHITECTURE/The_Axiomatic_Architecture_of_the_UNNS_Substrate.pdf#page=237)) are in `scripts/`; the dashboard links each of them.
 
 ## Contents
 
@@ -81,8 +82,8 @@ The order matters for the first three scripts (the dependency graph adds a colum
 
 ## What is extracted and what is editorial
 
-Identifiers, titles, releases, status flags, citations, line numbers and hashes are read from the frozen registers. The registry class, the assignment of results to chapters and the external-input column are editorial decisions (scripts/build_tables.py, dictionaries at the top), reviewed in Stage 3; they change no registered statement. 
+Identifiers, titles, releases, status flags, citations, line numbers and hashes are read from the frozen registers. The registry class, the assignment of results to chapters and the external-input column are editorial decisions (scripts/build_tables.py, dictionaries at the top), reviewed in Stage 3; they change no registered statement. Computational verification of the frozen releases is NOT_RERUN here.
 
 ## Repository notes
 
-This folder is placed as `projects/UNNS_AXIOMATIC_ARCHITECTURE/AXAUNNS_MONOGRAPH`, so that `python scripts/verify_workspace.py` finds the frozen collection at `../investigations` without options (a sibling folder `UNNS_AXIOMATIC_ARCHITECTURE/investigations` is found as well). Only the files of this folder are intended for the repository. No ignore file is used. 
+This folder is placed as `projects/AXAUNNS_MONOGRAPH`, beside `projects/UNNS_AXIOMATIC_ARCHITECTURE`, so that `python scripts/verify_workspace.py` finds the frozen collection at `../UNNS_AXIOMATIC_ARCHITECTURE/investigations` without options. Only the files of this folder are intended for the repository. No ignore file is used. Formulas in Markdown files follow the GitHub conventions described in EDITORIAL_NOTES.md, Section 7; the verifier checks them.
