@@ -4,11 +4,21 @@ Research record **CURV-I: Generative Connection and Curvature** (UNNS Research C
 
 Each release is a self-contained folder: a typeset record (`.pdf`, source `.tex`), its theorem register (`THEOREM_REGISTER.md`), a verification script (`curv_i_vNNN_verify.py`) with its recorded output (`curv_i_vNNN_verification.json`), and the search or helper scripts used by the record. Nothing in a release is changed by a later release; later releases cite earlier results by number.
 
+## Monograph
+
+The records are consolidated in *Generative Connection and Curvature: The Intrinsic Geometry of the UNNS Substrate*, version 1.0 (5 parts, 21 chapters, 419 pages).
+
+- [Read the monograph (PDF)](MONOGRAPH/Generative%20Connection%20and%20Curvature%20-%20version%201.0.pdf)
+- [Sources and supporting records](MONOGRAPH/curv_monograph_1.0_sources.tar.gz), with [checksums](MONOGRAPH/SHA256SUMS.txt)
+- [Interactive dashboard](UNNS_GENERATIVE_CONNECTION_CURVATURE_dashboard.html) (download the file and open it in a browser)
+
 ## Contents
 
 | Path | Content |
 |---|---|
 | `CURV_I_v001/` to `CURV_I_v014/` | The fourteen release folders (record PDF and TeX, theorem register, verification script and output, helper scripts) |
+| `MONOGRAPH/` | The monograph, version 1.0: PDF, source archive, manifest of the archive and checksums |
+| `UNNS_GENERATIVE_CONNECTION_CURVATURE_dashboard.html` | Interactive dashboard of the records and the monograph |
 | `RELEASES.md` | Release index: titles, results, numbers of checks and pages, reading order |
 | `EDITORIAL_CHANGES.md` | Wording changes made to the records for the repository, with SHA-256 before and after |
 | `FROZEN_SOURCE_HASHES.csv` | Size and SHA-256 of every file of every release folder |
@@ -65,3 +75,5 @@ The records establish the stated theorems and the stated finite checks. Claims i
 ## Citation
 
 UNNS Research Collective, *CURV-I: Generative Connection and Curvature*, releases v001 to v014, December 2026.
+
+UNNS Research Collective, *Generative Connection and Curvature: The Intrinsic Geometry of the UNNS Substrate*, version 1.0, December 2026.
