@@ -1,0 +1,8 @@
+# Errata and status changes for ASCI-I v013 (found while checking the final Collective review of v013; recorded in v014)
+
+1. **Remark after T83 ("The caveat for n>=5 and for collinear triples").** v013 said that labels with three collinear points were not treated and that rho <= first gap was not checked there [O]. This is resolved in v014 (T83b): for all planar labels of affine rank 2, rho <= s(1)-s(2) <= delta<sub>\*</sub>, hence |K-1/4| <= C d<sub>bdry</sub><sup>-2</sup> and Gamma<sub>\*</sub> <= 2 also with collinear triples.
+2. **Weights for n>=5 (T83 statement and the Collective review table).** v013 wrote "sharp for n>=5 only under no cancellation (generic weights)" and that rho<sub>kappa</sub> may depend on the weights through cancellations. v014 (T84b) shows that with no three labels collinear and distinct levels the leading circuit is unique (rho = s(1)-s(2)-s(3)+s(4)), so there is no cancellation and Gamma<sub>\*</sub> does not depend on the weights at all. The v013 caveat is only relevant for labels with collinear triples and special weights, where it remains [O].
+3. **11/105.** v013 reduced C<sub>inf</sub>(uniform) = (6/7)J and left J = 11/90 open [O]. The value J = 11/90 is now exact (hexagon gauge N = h(u)+h(v), A0 = 22/9, J = A0/20). The identification C<sub>inf</sub> = (6/7)J remains conditional on T82b (near-parallelogram law), so 11/105 as a limit constant is still [P\*], not [P].
+4. **Dirichlet observations.** The v013 remark "Monte Carlo at alpha=1/4 is inconsistent with a linear law" is explained in v014: F<sub>alpha</sub>(eps) ≍ eps<sup>3 alpha</sup> for alpha<1/3 (lower bound proved, upper bound numerical).
+
+No other statement of v013 was changed. v013 files are untouched; this folder only adds the errata.

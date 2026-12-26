@@ -1,0 +1,9 @@
+# Errata to ASCI-I v008 (applied in this folder, ASCI_I_v008_1; text only, scripts and logs of ASCI_I_v008 unchanged)
+
+1. Polytope asymptotics: the degenerate pairs det(a,b)=0 lie on a quadric, not a hyperplane; they contribute O(B<sup>4</sup> log B) lattice points, so the O(B<sup>5</sup>) error term stands.
+2. T54 (torsion-orbit law): the arc {X>0} u {+-T} contains no element of the cyclic group ⟨T⟩ other than O, +-T. It is NOT true that it contains no other real torsion point (real torsion is dense in the identity circle). Singular real specialisations, q<sup>3</sup>+8q<sup>2</sup>+5q-1=0 (one irrational positive root), must be excluded. The proof only ever used ⟨T⟩.
+3. T56: "bounded curvature => positive recurrence" is proved for heptagons only (v005); for general n it fails (a parallelogram has a<sub>i</sub> = 0). The n<=8 statement is the sufficiency direction. The star {9/2} of v008 only breaks the designated order (its vertex set is a regular nonagon in the other order); the genuine integral counterexample is in v009 (T65).
+4. The crossover B = 232 and all P<sub>words</sub> values of v008 Section 3 were computed in floating point with a pruned window: label [N], not [X]. (Re-derived by an independent exact-enumeration in v009; same values to 4 digits.)
+5. The selectivity definition of v008 Section 6 was too weak: any filter keeping one bounded set enriches (including the 1/102 source cap). See v009 Section 7.
+6. v008 Theorem 6 remark "no estimate for alphabets with vertices on the boundary" is superseded by the corner lower bound B<sup>-min(8,14 alpha)</sup> of v009 (T62).
+7. v008 said the sequence B<sup>4</sup> P<sub>words</sub> = 1.1, 1.9, 2.4 x 10<sup>-4</sup> (B = 1600, 2400, 3200) was "rising towards its limit": the limit is C<sub>W</sub>(120) = 7!\*729/((2 pi)<sup>4</sup> det G) = 5.128 x 10<sup>-4</sup> (v009, T61).

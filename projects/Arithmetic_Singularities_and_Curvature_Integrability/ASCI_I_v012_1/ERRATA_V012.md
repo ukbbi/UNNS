@@ -1,0 +1,6 @@
+# Errata for ASCI-I v012 (found while checking the Collective review of v012; recorded in v013)
+
+1. **T77, case B=2 (proof of the minimum, and the line in the T77 register).** v012 wrote "the six general-position configurations of T<sub>2</sub> all give 3/2". Exhaustive exact enumeration (v013 script, group V1a) gives: of the six general-position four-subsets of T<sub>2</sub>, THREE have eta = 1/2 (q<sub>\*</sub> = 3/2): {(0,0),(0,1),(1,1),(2,0)}, {(0,0),(0,2),(1,0),(1,1)}, {(0,1),(1,0),(2,0),(0,2)}; the other THREE are parallelograms (eta = 1, excluded from Q<sub>4</sub>(B)). The conclusion Q<sub>4</sub>(2) = {3/2} (min = max = 3/2) is unchanged.
+2. **T80 (addition, not an error).** For all coprime r < s: B<sub>min</sub>(r,s) <= s. Proof: the trapezoid (0,0),(s,0),(0,1),(r,1) lies in T<sub>s</sub> (r+1 <= s), has relation (r, s, -s, -r) up to order/sign, hence eta = r/s. Equality for m = s - r = 1 (T79). Verified for all coprime pairs s <= 300 and on the whole v012 table (20 599 rows, max B<sub>min</sub>/s = 1.0). So B = s is an unconditional initial search cap for the T80 algorithm.
+
+Nothing else in v012 was changed. v012 files are untouched; this folder only adds the errata. Corrections verified in ASCI_I_v013 (group V1).
