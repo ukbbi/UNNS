@@ -15,6 +15,14 @@ A planar *sector* is a finite set of labelled points carrying a curvature K. ASC
 
 Earlier versions contain statements that were later sharpened or corrected. Check the register and the `ERRATA` files before citing them.
 
+## Monograph
+
+The results are consolidated in *The Arithmetic of Singularity: Curvature, Integrability and Realizability in Nested Number Sequences*, version 1.0 (4 parts, 18 chapters, 294 pages).
+
+- [Read the monograph (PDF)](MONOGRAPH/The%20Arithmetic%20of%20Singularity%20-%20version%201.0.pdf)
+- [Sources, programs and data](MONOGRAPH/arithmetic_of_singularity_1.0_sources.tar.gz), with [checksums](MONOGRAPH/SHA256SUMS.txt)
+- [Interactive dashboard](https://unns.tech/media/unns/UNNS_Arithmetic_Singularities/UNNS_ARITHMETIC_OF_SINGULARITY_dashboard.html)
+
 ## Main results
 
 - **Critical exponent.** For four labels q\* = (2 − η) / (2(1 − η)), independent of the weights, where η is determined by the affine relation of the points. A circuit formula gives the integrability criterion for every configuration.
@@ -38,6 +46,7 @@ The central open problem is to show that the non-corner contributions, summed ov
 | `ASCI_I_v007` to `v011_1` | Block alphabets and probability laws |
 | `ASCI_I_v012` to `v014_2` | Random four-block critical exponent, reinforced laws |
 | `ASCI_I_v015`, `v015_1` | Corner theory and consolidation |
+| `MONOGRAPH` | The monograph, version 1.0 |
 
 A version folder holds its paper (TeX and PDF) and, where computation is involved, scripts, recorded outputs and data. Folders whose names end in `_1` or `_2` may hold only corrections.
 
